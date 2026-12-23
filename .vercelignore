@@ -1,0 +1,23 @@
+.venv
+.claude
+video
+audio
+certificates
+scripts/_tmp
+__pycache__
+*.pyc
+dark-scene-crows-outdoors.jpg
+Gemini_Generated_Image.png
+gemini_generated_video_82c7a5d4.mp4
+gemini_generated_video_aa8a792b.mp4
+gemini_generated_video_5398f5fc.mp4
+Boruto - Naruto the Movie (29).mp4
+Naruto_-_Itachi_Theme_Song_-_Senya_(mp3.pm).mp3
+crow-swarm-source.jpg
+main.py
+pyproject.toml
+uv.lock
+.python-version
+dist
+node_modules
+.env*

@@ -1,0 +1,57 @@
+{
+  "totalDurationSec": 10.0,
+  "frameCount": 150,
+  "framePattern": "/frames/frame_{index}.webp",
+  "poster": "/media/village-poster.webp",
+  "extendedVideo": "/media/village-extended.mp4",
+  "narratedVideo": "/media/village-showcase-narrated.mp4",
+  "themeAudioSrc": "/audio/senya-theme.mp3",
+  "speechAudioSrc": "/audio/itachi-speech.mp3",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "index": 1,
+      "title": "Konoha Vigil",
+      "subtitle": "CUDA Kernels \u00b7 Quantized LLM Inference \u00b7 Agentic AI",
+      "caption": "Listening to what lies beneath the surface: bare-metal CUDA kernels, quantized LLM inference, and multi-agent infrastructure.",
+      "metrics": [
+        "sm_75 Turing",
+        "33 Public Repos",
+        "B.Tech ECE"
+      ],
+      "scrollStart": 0.0,
+      "scrollEnd": 0.34,
+      "videoTimestampSec": 0.0
+    },
+    {
+      "id": "chapter-2",
+      "index": 2,
+      "title": "Silicon Architecture",
+      "subtitle": "2.70 TOPS W4A8 \u00b7 169 GB/s Decode \u00b7 321 GFLOPS MatMul",
+      "caption": "Exploring INT4 & INT8 kernels, FlashDecoding, PagedAttention, and RadixCache built from scratch in C++17.",
+      "metrics": [
+        "2.70 TOPS W4A8",
+        "169 GB/s Q4_0",
+        "321 GFLOPS MatMul"
+      ],
+      "scrollStart": 0.34,
+      "scrollEnd": 0.68,
+      "videoTimestampSec": 3.4
+    },
+    {
+      "id": "chapter-3",
+      "index": 3,
+      "title": "Autonomous Systems",
+      "subtitle": "LangGraph \u00b7 Model Context Protocol \u00b7 AWS Serverless",
+      "caption": "Inspecting production multi-agent SDKs, PostgreSQL async services, 29 core disciplines, and verified certifications.",
+      "metrics": [
+        "156 Tests Passed",
+        "MCP stdio/SSE/HTTP",
+        "4 Verified Certs"
+      ],
+      "scrollStart": 0.68,
+      "scrollEnd": 1.0,
+      "videoTimestampSec": 6.8
+    }
+  ]
+}
